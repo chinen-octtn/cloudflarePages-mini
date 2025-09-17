@@ -1,0 +1,2 @@
+# cloudflarePages-mini
+Cloudflare Pagesで動作テストするためのミニマム構成を考える。Basic認証をかけてstaticなファイルを設置できる。
